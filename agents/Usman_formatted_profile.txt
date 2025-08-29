@@ -1,0 +1,49 @@
+**Profile for Usman Raja**
+
+**Headline:** Data Analysis & Data Science Trainer
+
+**Summary (About Section):**
+I am an aspiring AI and Data Science enthusiast, currently enriching my expertise through an M.Tech. in Functional Materials and Nanotechnology at IIT Madras. My academic foundation in Physics and a keen interest in deep learning and machine learning fuels my passion for harnessing data to drive innovation.
+
+My journey has been marked by hands-on projects, notably in translating RGB to thermal images using advanced GAN models and integrated data analysis in particle physics through deep learning techniques. Proficient in Python, C++, and SQL, I leverage these tools to uncover insights and solve complex problems.
+
+Beyond academia, my experience with IoT device development at IIT Madras Pravartak Foundation Technology underscores my commitment to practical applications of AI. Here, I've combined my technical acumen with a desire to positively impact sectors like agriculture.
+
+I am now keenly exploring opportunities in AI and Data Science, aiming to contribute to projects where technology serves as a catalyst for real-world solutions.
+
+**Experience:**
+
+1. **Data Analysis & Data Science Trainer** at SkillCircle™ (6/2025 - Present)
+    * [No description provided]
+
+2. **Data Scientist** at Geeks of Gurukul (9/2024 - 6/2025)
+    * [No description provided]
+
+3. **Project Intern** at Office of Innovation and Entrepreneurship IIT Madras (6/2024 - 9/2024)
+    * [No description provided]
+
+4. **Software Developer** at QuanHack solution (6/2024 - 9/2024)
+    * [No description provided]
+
+5. **Teaching Assistant** at Indian Institute of Technology, Madras (7/2023 - 12/2023)
+    * M.Tech (nanotechnology).
+
+**Education:**
+
+*   **M.tech** - Indian Institute of Technology, Madras (2022 - 2024)
+*   **M.Sc** in Physics - IPS Academy Indore (2019 - 2021)
+*   **Bachelor of Science - B.Sc** - St. aloysius College, Jabalpur (2016 - 2019)
+
+**Top Skills:**
+*   Java
+*   Amazon Web Services (AWS)
+*   Google BigQuery
+*   vertex ai
+
+**Certifications:**
+*   Deep Learning with Pytorch and Tensorflow2 (Udemy)
+*   Deep Learning Masterclass with TensorFlow 2 Over 20 Projects. (Udemy)
+*   The Complete Web Development Course - Build 15 Projects. (Udemy)
+*   Supervised Machine Learning: Regression and Classification (DeepLearning.AI)
+*   Responsible AI: Applying AI Principles with Google Cloud (Google)
+*   Data skill 3 day challenge (Crion Versity | Your Learning Platform)
